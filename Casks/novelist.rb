@@ -1,9 +1,9 @@
 cask "novelist" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "a9c12fe5b43d5dec7a1ca88dad4d3a71630371cefab387c7af6fb030362c3429",
-         intel: "4466c1f768cc2696b1d4bff3a2ce6d67348e50f1121d0be8ef1acb0562a08157"
+  version "0.7.1"
+  sha256 arm:   "20862f667926040aab1e3f791ef0c075cd6dbc766cecc363320057a5a7b2b899",
+         intel: "605f5ba1a7a1b60fd205d456069cc4e29f85143d01764d70dc09847c2e7c63a5"
 
   url "https://github.com/Saber-AI-Research/Novelist/releases/download/v#{version}/Novelist_#{version}_#{arch}.dmg",
       verified: "github.com/Saber-AI-Research/Novelist/"
